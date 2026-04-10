@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KIB | 個人履歷 - 亞洲大學</title>
+    <title>KIB | 個人履歷 - 亞洲大學人工智慧學系</title>
     <style>
-        /* CSS 藝術風格設定 */
         :root {
-            --warm-beige: #e5d9c6; /* 暖大地色 */
+            --warm-beige: #e5d9c6; 
             --soft-brown: #8c7a6b;
             --text-dark: #3e3a36;
-            --white-glass: rgba(255, 255, 255, 0.9);
         }
 
         body {
@@ -49,7 +47,6 @@
             flex-direction: column;
         }
 
-        /* 頂部姓名區 */
         header {
             padding: 50px 60px;
             display: flex;
@@ -58,19 +55,8 @@
             background: white;
         }
 
-        .name-title h1 {
-            font-size: 3rem;
-            margin: 0;
-            letter-spacing: 8px;
-            font-weight: normal;
-        }
-
-        .name-title p {
-            color: var(--soft-brown);
-            letter-spacing: 4px;
-            margin-top: 10px;
-            font-size: 1.1rem;
-        }
+        .name-title h1 { font-size: 3rem; margin: 0; letter-spacing: 8px; font-weight: normal; }
+        .name-title p { color: var(--soft-brown); letter-spacing: 4px; margin-top: 10px; font-size: 1.1rem; }
 
         .top-contact {
             text-align: right;
@@ -79,13 +65,11 @@
             line-height: 1.6;
         }
 
-        /* 中間照片區 */
         .hero-section {
             background-color: var(--warm-beige);
             padding: 80px 0;
             display: flex;
             justify-content: center;
-            position: relative;
         }
 
         .photo-circle {
@@ -93,19 +77,12 @@
             height: 280px;
             border-radius: 50%;
             border: 1px solid var(--soft-brown);
-            padding: 15px; /* 創造外圈白色間隔 */
+            padding: 15px;
             background: white;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
         }
 
-        .profile-photo {
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-            object-fit: cover;
-        }
+        .profile-photo { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
 
-        /* 內容區塊 */
         .content-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -125,25 +102,9 @@
             color: var(--soft-brown);
         }
 
-        .info-block {
-            line-height: 1.8;
-            color: #555;
-            margin-bottom: 30px;
-        }
-
-        .skill-item {
-            display: flex;
-            align-items: center;
-            margin-bottom: 15px;
-        }
-
-        .skill-dot {
-            width: 8px;
-            height: 8px;
-            background: var(--soft-brown);
-            border-radius: 50%;
-            margin-right: 15px;
-        }
+        .info-block { line-height: 1.8; color: #555; margin-bottom: 30px; }
+        .skill-item { display: flex; align-items: center; margin-bottom: 15px; }
+        .skill-dot { width: 8px; height: 8px; background: var(--soft-brown); border-radius: 50%; margin-right: 15px; }
 
         @media (max-width: 768px) {
             .content-grid { grid-template-columns: 1fr; padding: 40px; }
@@ -154,7 +115,7 @@
 </head>
 <body>
 
-    <div id="music-control">🎵 點擊頁面開啟音樂</div>
+    <div id="music-control">🎵 點擊開始音樂 | 連點兩下開關</div>
     <audio id="bg-music" loop>
         <source src="music/music.mp3" type="audio/mpeg">
     </audio>
@@ -163,11 +124,11 @@
         <header>
             <div class="name-title">
                 <h1>KIB</h1>
-                <p>資訊工程學系</p>
+                <p>人工智慧學系</p>
             </div>
             <div class="top-contact">
                 <div>k0983522467@gmail.com</div>
-                <div>0902-171-897</div>
+                <div>電話：****-***-897</div>
                 <div>學號：114022011</div>
             </div>
         </header>
@@ -183,15 +144,15 @@
                 <section>
                     <h2>介紹</h2>
                     <div class="info-block">
-                        你好，我是 KIB！目前就讀於亞洲大學資訊工程學系。我對程式開發充滿熱情，特別喜歡解決生活中的技術問題，並持續精進網頁開發技術與 Git 版本控制系統。
+                        你好，我是 KIB！目前就讀於亞洲大學人工智慧學系。我對 AI 領域充滿熱情，特別喜歡解決技術問題，並持續精進網頁開發與 Git 版本控制系統。
                     </div>
                 </section>
                 <section>
                     <h2>教育</h2>
                     <div class="info-block">
                         <strong>2023 - 現在</strong><br>
-                        亞洲大學 資訊工程學系<br>
-                        專注於軟體開發與網頁前端技術。
+                        亞洲大學 人工智慧學系<br>
+                        專注於軟體開發、AI 基礎理論與網頁技術實作。
                     </div>
                 </section>
             </div>
@@ -201,16 +162,16 @@
                     <h2>技能專長</h2>
                     <div class="info-block">
                         <div class="skill-item"><div class="skill-dot"></div>HTML / CSS</div>
-                        <div class="skill-item"><div class="skill-dot"></div>JavaScript (ES6)</div>
+                        <div class="skill-item"><div class="skill-dot"></div>JavaScript</div>
                         <div class="skill-item"><div class="skill-dot"></div>Git / GitHub</div>
                         <div class="skill-item"><div class="skill-dot"></div>Python</div>
-                        <div class="skill-item"><div class="skill-dot"></div>問題分析</div>
+                        <div class="skill-item"><div class="skill-dot"></div>AI 問題分析</div>
                     </div>
                 </section>
                 <section>
                     <h2>期許</h2>
                     <div class="info-block">
-                        希望能將在亞大所學的理論與實務結合，開發出兼具美感與實用性的網頁應用程式。
+                        希望能將在亞大人工智慧學系所學的理論與實務結合，開發出兼具美感與 AI 功能的實用網頁程式。
                     </div>
                 </section>
             </div>
@@ -221,12 +182,22 @@
         const music = document.getElementById('bg-music');
         const control = document.getElementById('music-control');
 
+        // 點擊第一下播放
         document.body.addEventListener('click', () => {
             if (music.paused) {
                 music.play();
-                control.style.display = 'none';
+                control.style.opacity = '0.5'; // 播放後提示變淡
             }
         }, { once: true });
+
+        // 連點兩下切換暫停/播放
+        document.body.addEventListener('dblclick', () => {
+            if (music.paused) {
+                music.play();
+            } else {
+                music.pause();
+            }
+        });
     </script>
 
 </body>
